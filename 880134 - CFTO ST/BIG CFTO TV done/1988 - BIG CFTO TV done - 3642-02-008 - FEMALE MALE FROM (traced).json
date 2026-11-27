@@ -1,0 +1,123 @@
+{
+ "drawing": "Consoles/1980-1989/BIG CFTO TV done/1988 - BIG CFTO TV done - 3642-02-008 - FEMALE MALE FROM.jpg",
+ "version": 1,
+ "trace": "_traces/07a62f4140fe9f20.svg",
+ "sheet": {
+  "number": "3642-02-008",
+  "title": "Female Male From",
+  "dtype": "02",
+  "type": "schematic",
+  "size": "B",
+  "size_assumed": true,
+  "rotate": 0,
+  "px": [1414, 2000],
+  "mm": [305.3, 431.8],
+  "mm_per_px": 0.2159
+ },
+ "units": "mm; x right, y up from the sheet's lower-left corner (as in the (traced).dxf)",
+ "bbox": [4.3, 0.0, 305.4, 429.6],
+ "outlines": {
+  "line": {"rings": 116, "straight": {"n": 755, "mm": 1400.0}, "curved": {"n": 161, "mm": 235.9}},
+  "text": {"rings": 163, "straight": {"n": 1052, "mm": 1058.3}, "curved": {"n": 303, "mm": 423.0}}
+ },
+ "centre_lines": {
+  "layers": {
+   "line": {"paths": 527, "straight": {"n": 561, "mm": 724.4}, "curved": {"n": 78, "mm": 91.8}},
+   "text": {"paths": 659, "straight": {"n": 963, "mm": 703.2}, "curved": {"n": 0, "mm": 0.0}}
+  },
+  "closed_paths": 28,
+  "orientation": {"horizontal": {"n": 405, "mm": 599.8}, "vertical": {"n": 365, "mm": 266.4}, "diagonal": {"n": 754, "mm": 561.4}},
+  "note": "straight runs by direction (within 5°); curved = runs that fit a circle"
+ },
+ "circles": [
+  {"c": [268.9, 330.7], "r": 1.7, "kind": "arc", "span": 211, "from": ["centre line"], "start": 199},
+  {"c": [268.8, 346.6], "r": 1.6, "kind": "arc", "span": 220, "from": ["centre line"], "start": 199},
+  {"c": [268.8, 362.3], "r": 1.6, "kind": "arc", "span": 214, "from": ["centre line"], "start": 197},
+  {"c": [269.1, 329.3], "r": 1.6, "kind": "arc", "span": 117, "from": ["centre line"], "start": 24},
+  {"c": [255.8, 329.9], "r": 1.4, "kind": "circle", "span": 291, "from": ["centre line"]},
+  {"c": [255.8, 353.6], "r": 1.4, "kind": "circle", "span": 283, "from": ["centre line"]},
+  {"c": [255.6, 337.8], "r": 1.3, "kind": "circle", "span": 282, "from": ["centre line"]},
+  {"c": [255.8, 268.1], "r": 1.3, "kind": "circle", "span": 284, "from": ["centre line"]},
+  {"c": [255.8, 260.1], "r": 1.3, "kind": "circle", "span": 298, "from": ["centre line"]},
+  {"c": [255.8, 361.5], "r": 1.3, "kind": "circle", "span": 281, "from": ["centre line"]},
+  {"c": [255.7, 345.8], "r": 1.3, "kind": "arc", "span": 260, "from": ["centre line"], "start": 354},
+  {"c": [255.7, 275.9], "r": 1.3, "kind": "circle", "span": 360, "from": ["centre line"]},
+  {"c": [255.7, 322.0], "r": 1.3, "kind": "circle", "span": 360, "from": ["centre line"]},
+  {"c": [239.3, 267.6], "r": 0.8, "kind": "arc", "span": 226, "from": ["centre line"], "start": 112}
+ ],
+ "boxes": [],
+ "text": {
+  "words": 25,
+  "lines": [
+   {"mm": [237.3, 397.5, 253.0, 401.3], "text": "609-37S"},
+   {"mm": [265.3, 397.5, 281.1, 401.3], "text": "FDC-37P"},
+   {"mm": [237.3, 393.8, 253.0, 398.1], "text": "(FEMALE)"},
+   {"mm": [265.3, 393.8, 277.9, 398.1], "text": "(MALE)"},
+   {"mm": [220.0, 385.2, 240.5, 390.0], "text": "FROM PFL"},
+   {"mm": [220.0, 380.8, 229.3, 385.6], "text": "BUS"},
+   {"mm": [241.6, 354.9, 247.6, 358.8], "text": "DIR"},
+   {"mm": [249.1, 355.4, 262.5, 359.2], "text": "127,128"},
+   {"mm": [251.3, 347.4, 260.4, 351.7], "text": "(129)"},
+   {"mm": [216.1, 342.0, 224.8, 346.8], "text": "CUE"},
+   {"mm": [249.1, 339.8, 262.5, 343.7], "text": "133.134"},
+   {"mm": [212.9, 337.7, 227.6, 342.5], "text": "INPUTS"},
+   {"mm": [212.4, 332.7, 229.3, 337.0], "text": "+8 dBm"},
+   {"mm": [251.3, 331.2, 260.4, 335.5], "text": "(135)"},
+   {"mm": [249.1, 323.6, 262.5, 328.0], "text": "136,137"},
+   {"mm": [251.3, 315.4, 260.4, 319.7], "text": "(138)"},
+   {"mm": [253.5, 277.2, 259.5, 281.1], "text": "TBI"},
+   {"mm": [212.9, 273.3, 232.7, 278.1], "text": "SWITCHED"},
+   {"mm": [210.3, 269.0, 233.0, 273.8], "text": "CUE INPUT"},
+   {"mm": [252.8, 269.7, 259.3, 273.5], "text": "105"},
+   {"mm": [214.6, 264.7, 233.0, 269.0], "text": "CONTROL"},
+   {"mm": [252.4, 262.1, 259.5, 265.9], "text": "104"},
+   {"mm": [206.0, 257.1, 214.6, 262.4], "text": "CUE"},
+   {"mm": [216.1, 257.8, 247.4, 262.6], "text": "SPEAKER MUTE"},
+   {"mm": [252.4, 253.9, 259.5, 257.7], "text": "105"}
+  ]
+ },
+ "dots": [],
+ "nets": {
+  "groups": 26,
+  "wire_runs": 83,
+  "dotted_junctions": 0,
+  "note": "first pass: horizontal / vertical centre-line runs of 0.8 mm or more, joined end to end; groups under 5 mm left out; components (diagonal or curved ink) separate groups; labels are OCR words within 5 mm of a free end; long straight lines along the frame left out",
+  "list": [
+   {"mm": 48.4, "runs": 4, "ends": 3, "bbox": [257.1, 344.4, 305.1, 345.9], "labels": ["(129)", "133.134"]},
+   {"mm": 48.4, "runs": 4, "ends": 3, "bbox": [257.1, 359.9, 304.9, 361.6], "labels": ["127,128"]},
+   {"mm": 47.1, "runs": 3, "ends": 2, "bbox": [257.1, 329.9, 305.1, 330.1], "labels": ["(135)", "136,137"]},
+   {"mm": 46.0, "runs": 1, "ends": 2, "bbox": [259.1, 387.8, 305.1, 388.0], "labels": []},
+   {"mm": 41.2, "runs": 1, "ends": 2, "bbox": [234.7, 321.0, 234.7, 362.3], "labels": []},
+   {"mm": 22.5, "runs": 2, "ends": 2, "bbox": [83.3, 143.6, 106.2, 143.6], "labels": []},
+   {"mm": 20.5, "runs": 2, "ends": 2, "bbox": [123.1, 143.8, 144.0, 143.8], "labels": []},
+   {"mm": 16.8, "runs": 2, "ends": 2, "bbox": [257.1, 322.1, 268.8, 327.5], "labels": ["136,137", "(138)"]},
+   {"mm": 16.8, "runs": 2, "ends": 2, "bbox": [257.1, 337.9, 268.8, 343.3], "labels": ["133.134", "(135)"]},
+   {"mm": 16.8, "runs": 2, "ends": 2, "bbox": [257.1, 353.6, 268.8, 359.0], "labels": ["127,128", "(129)"]},
+   {"mm": 14.3, "runs": 1, "ends": 2, "bbox": [242.9, 387.5, 257.1, 387.8], "labels": ["(FEMALE)", "FROM PFL"]},
+   {"mm": 11.0, "runs": 1, "ends": 2, "bbox": [234.7, 265.8, 234.7, 276.8], "labels": ["SWITCHED", "CUE INPUT", "CONTROL", "SPEAKER MUTE"]},
+   {"mm": 7.6, "runs": 1, "ends": 2, "bbox": [63.7, 143.6, 71.2, 143.6], "labels": []},
+   {"mm": 6.0, "runs": 1, "ends": 2, "bbox": [155.4, 143.8, 161.5, 143.8], "labels": []},
+   {"mm": 5.4, "runs": 1, "ends": 2, "bbox": [265.6, 268.1, 271.0, 268.1], "labels": []},
+   {"mm": 5.4, "runs": 1, "ends": 2, "bbox": [265.6, 275.9, 271.0, 275.9], "labels": []},
+   {"mm": 5.4, "runs": 1, "ends": 2, "bbox": [276.1, 260.2, 281.5, 260.4], "labels": []},
+   {"mm": 5.4, "runs": 1, "ends": 2, "bbox": [276.1, 268.1, 281.5, 268.1], "labels": []},
+   {"mm": 5.4, "runs": 1, "ends": 2, "bbox": [276.1, 275.9, 281.5, 276.1], "labels": []},
+   {"mm": 5.4, "runs": 1, "ends": 2, "bbox": [286.5, 260.4, 291.9, 260.4], "labels": []},
+   {"mm": 5.4, "runs": 1, "ends": 2, "bbox": [286.7, 268.1, 292.1, 268.1], "labels": []},
+   {"mm": 5.4, "runs": 1, "ends": 2, "bbox": [297.1, 260.4, 302.5, 260.4], "labels": []},
+   {"mm": 5.4, "runs": 1, "ends": 2, "bbox": [297.1, 276.1, 302.5, 276.1], "labels": []},
+   {"mm": 5.4, "runs": 1, "ends": 2, "bbox": [297.3, 268.1, 302.7, 268.1], "labels": []},
+   {"mm": 5.2, "runs": 1, "ends": 2, "bbox": [265.8, 260.2, 271.0, 260.4], "labels": []},
+   {"mm": 5.2, "runs": 1, "ends": 2, "bbox": [286.7, 275.9, 291.9, 276.1], "labels": []}
+  ]
+ },
+ "summary": [
+  "- **Sheet:** schematic 3642-02-008, size B (assumed) 305 × 432 mm, 1414 × 2000 px traced (0.216 mm/px)",
+  "- **Ink extent:** 4–305 mm across, 0–430 mm up",
+  "- **Outlines:** line 116 rings, 755 straight (1,400 mm) / 161 curved (236 mm); text 163 rings, 1,052 straight (1,058 mm) / 303 curved (423 mm)",
+  "- **Centre lines:** 1,186 paths (28 closed); straight 1,428 mm, curved 91.8 mm; horizontal 600 mm, vertical 266 mm, diagonal 561 mm",
+  "- **Circles and arcs:** 8 circles, 6 arcs; largest r 1.4 @ (255.8, 329.9), r 1.4 @ (255.8, 353.6), r 1.3 @ (255.6, 337.8), r 1.3 @ (255.8, 268.1)",
+  "- **Words (OCR):** 25 in 25 lines: 609-37S · FDC-37P · (FEMALE) · (MALE) · FROM PFL · BUS · DIR · 127,128 · (129) · CUE · 133.134 · INPUTS",
+  "- **Wiring (first pass):** 26 connected wire groups from 83 runs; labelled ends: 48 mm → (129), 133.134; 48 mm → 127,128; 47 mm → (135), 136,137; 17 mm → 136,137, (138); 17 mm → 133.134, (135)"
+ ]
+}

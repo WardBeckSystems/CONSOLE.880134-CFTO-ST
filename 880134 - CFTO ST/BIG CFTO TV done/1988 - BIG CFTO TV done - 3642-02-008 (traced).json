@@ -1,0 +1,54 @@
+{
+ "drawing": "Consoles/1980-1989/BIG CFTO TV done/1988 - BIG CFTO TV done - 3642-02-008.jpg",
+ "version": 1,
+ "trace": "_traces/f4a442585676e6be.svg",
+ "sheet": {
+  "number": "3642-02-008",
+  "title": "",
+  "dtype": "02",
+  "type": "schematic",
+  "size": "B",
+  "size_assumed": true,
+  "rotate": 0,
+  "px": [1414, 2000],
+  "mm": [305.3, 431.8],
+  "mm_per_px": 0.2159
+ },
+ "units": "mm; x right, y up from the sheet's lower-left corner (as in the (traced).dxf)",
+ "bbox": [0.4, 0.0, 305.3, 431.8],
+ "outlines": {"line": {"rings": 81, "straight": {"n": 511, "mm": 1024.5}, "curved": {"n": 51, "mm": 57.7}}},
+ "centre_lines": {
+  "layers": {"line": {"paths": 470, "straight": {"n": 493, "mm": 609.0}, "curved": {"n": 3, "mm": 1.7}}},
+  "closed_paths": 2,
+  "orientation": {"horizontal": {"n": 149, "mm": 297.3}, "vertical": {"n": 143, "mm": 183.1}, "diagonal": {"n": 201, "mm": 128.5}},
+  "note": "straight runs by direction (within 5°); curved = runs that fit a circle"
+ },
+ "circles": [{"c": [4.0, 159.3], "r": 0.7, "kind": "arc", "span": 156, "from": ["centre line"], "start": 78}],
+ "boxes": [],
+ "text": {"words": 0, "lines": [], "note": "no OCR words typed in (the sheet was read turned, or no words were found)"},
+ "dots": [],
+ "nets": {
+  "groups": 8,
+  "wire_runs": 44,
+  "dotted_junctions": 0,
+  "note": "first pass: horizontal / vertical centre-line runs of 0.8 mm or more, joined end to end; groups under 5 mm left out; components (diagonal or curved ink) separate groups; labels are OCR words within 5 mm of a free end; long straight lines along the frame left out",
+  "list": [
+   {"mm": 39.9, "runs": 1, "ends": 2, "bbox": [265.1, 144.0, 305.1, 144.0], "labels": []},
+   {"mm": 28.9, "runs": 3, "ends": 2, "bbox": [234.7, 144.0, 264.5, 144.0], "labels": []},
+   {"mm": 23.8, "runs": 2, "ends": 2, "bbox": [0.9, 144.9, 25.0, 145.1], "labels": []},
+   {"mm": 23.3, "runs": 1, "ends": 2, "bbox": [176.4, 144.0, 199.7, 144.0], "labels": []},
+   {"mm": 14.7, "runs": 2, "ends": 2, "bbox": [218.9, 144.0, 234.0, 144.0], "labels": []},
+   {"mm": 9.7, "runs": 2, "ends": 2, "bbox": [92.4, 144.7, 102.6, 144.7], "labels": []},
+   {"mm": 8.0, "runs": 3, "ends": 2, "bbox": [203.2, 144.0, 212.0, 144.0], "labels": []},
+   {"mm": 6.5, "runs": 1, "ends": 2, "bbox": [145.5, 144.2, 152.0, 144.2], "labels": []}
+  ]
+ },
+ "summary": [
+  "- **Sheet:** schematic 3642-02-008, size B (assumed) 305 × 432 mm, 1414 × 2000 px traced (0.216 mm/px)",
+  "- **Ink extent:** 0–305 mm across, 0–432 mm up",
+  "- **Outlines:** line 81 rings, 511 straight (1,024 mm) / 51 curved (57.7 mm)",
+  "- **Centre lines:** 470 paths (2 closed); straight 609 mm, curved 1.7 mm; horizontal 297 mm, vertical 183 mm, diagonal 128 mm",
+  "- **Circles and arcs:** 0 circles, 1 arcs",
+  "- **Wiring (first pass):** 8 connected wire groups from 44 runs"
+ ]
+}
