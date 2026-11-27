@@ -1,0 +1,80 @@
+{
+ "drawing": "Consoles/1980-1989/880134 - CFTO ST/1988 - 880134 - 880134-04-004 - CFTO-TV STEREO TELEVISION CONSOLE REAR VIEW LAYOUT.jpg",
+ "version": 1,
+ "trace": "_traces/8eb9fb438b650a65.svg",
+ "sheet": {
+  "number": "880134-04-004",
+  "title": "Cfto-Tv Stereo Television Console Rear View",
+  "dtype": "04",
+  "type": "layout",
+  "size": "B",
+  "size_assumed": true,
+  "rotate": 0,
+  "px": [2000, 1294],
+  "mm": [431.8, 279.4],
+  "mm_per_px": 0.2159
+ },
+ "units": "mm; x right, y up from the sheet's lower-left corner (as in the (traced).dxf)",
+ "bbox": [1.3, -0.1, 431.6, 279.4],
+ "outlines": {
+  "line": {"rings": 454, "straight": {"n": 4620, "mm": 13886.9}, "curved": {"n": 559, "mm": 674.7}},
+  "text": {"rings": 108, "straight": {"n": 598, "mm": 664.6}, "curved": {"n": 197, "mm": 272.5}},
+  "tb": {"rings": 37, "straight": {"n": 204, "mm": 295.3}, "curved": {"n": 33, "mm": 42.9}}
+ },
+ "circles": [{"c": [3.6, 15.3], "r": 1.7, "kind": "circle", "span": 360, "from": ["outline (one edge)"]}],
+ "boxes": [
+  {"mm": [143.6, 177.3, 150.4, 189.8], "w": 6.9, "h": 12.5, "from": "ring"},
+  {"mm": [277.0, 155.2, 336.6, 164.9], "w": 59.6, "h": 9.7, "from": "ring"},
+  {"mm": [143.6, 155.0, 150.3, 164.3], "w": 6.7, "h": 9.3, "from": "ring"},
+  {"mm": [143.6, 150.5, 150.3, 154.8], "w": 6.7, "h": 4.3, "from": "ring"},
+  {"mm": [40.4, 149.8, 81.0, 154.4], "w": 40.6, "h": 4.5, "from": "ring"},
+  {"mm": [277.0, 146.4, 336.6, 150.9], "w": 59.6, "h": 4.5, "from": "ring"},
+  {"mm": [143.8, 146.2, 150.1, 150.3], "w": 6.3, "h": 4.1, "from": "ring"},
+  {"mm": [277.0, 120.9, 336.8, 146.4], "w": 59.8, "h": 25.5, "from": "ring"},
+  {"mm": [143.8, 120.7, 150.3, 124.8], "w": 6.5, "h": 4.1, "from": "ring"},
+  {"mm": [218.9, 102.3, 244.4, 118.7], "w": 25.5, "h": 16.4, "from": "ring"},
+  {"mm": [158.5, 102.1, 218.7, 118.5], "w": 60.2, "h": 16.5, "from": "ring"},
+  {"mm": [278.3, 65.8, 284.3, 97.6], "w": 6.0, "h": 31.7, "from": "ring"},
+  {"mm": [93.7, 65.2, 100.0, 96.9], "w": 6.3, "h": 31.7, "from": "ring"},
+  {"mm": [186.5, 70.8, 191.5, 92.4], "w": 5.0, "h": 21.6, "from": "ring"},
+  {"mm": [278.3, 59.6, 284.3, 65.6], "w": 6.0, "h": 6.0, "from": "ring"},
+  {"mm": [93.9, 58.9, 100.0, 65.0], "w": 6.0, "h": 6.0, "from": "ring"},
+  {"mm": [346.5, 26.8, 421.2, 35.8], "w": 74.7, "h": 9.1, "from": "ring", "words": ["WARD-BECK SYSTEMS", "WBS)"], "in_title_block": true},
+  {
+   "mm": [346.5, 14.0, 421.2, 26.8],
+   "w": 74.7,
+   "h": 12.7,
+   "from": "ring",
+   "words": ["CFTO-TV", "CONSOLE", "STEREO", "TELEVISION", "REAR", "VIEW LAYOUT"]
+  },
+  {"mm": [355.6, 7.8, 373.1, 13.9], "w": 17.5, "h": 6.1, "from": "ring"},
+  {"mm": [378.7, 7.8, 413.4, 13.8], "w": 34.8, "h": 6.0, "from": "ring", "words": ["880134", "04-004"]},
+  {"mm": [413.7, 8.0, 421.4, 13.8], "w": 7.8, "h": 5.8, "from": "ring"},
+  {"mm": [346.5, 7.8, 355.4, 13.6], "w": 8.9, "h": 5.8, "from": "ring", "words": ["ScF", "1:4"]}
+ ],
+ "text": {
+  "words": 12,
+  "lines": [
+   {"mm": [351.1, 28.7, 367.9, 33.0], "text": "WBS)"},
+   {"mm": [374.8, 29.1, 418.6, 33.9], "text": "WARD-BECK SYSTEMS"},
+   {"mm": [384.1, 22.0, 400.7, 25.9], "text": "CFTO-TV"},
+   {"mm": [402.4, 18.4, 418.6, 22.7], "text": "CONSOLE"},
+   {"mm": [365.7, 17.9, 400.7, 22.2], "text": "STEREO TELEVISION"},
+   {"mm": [374.4, 14.0, 410.0, 18.4], "text": "REAR VIEW LAYOUT"},
+   {"mm": [347.6, 11.7, 354.1, 13.8], "text": "ScF"},
+   {"mm": [348.5, 6.9, 354.9, 10.7], "text": "1:4"},
+   {"mm": [380.8, 8.2, 411.1, 12.5], "text": "880134 04-004"}
+  ]
+ },
+ "title_block": {"mm": [342.5, 23.0, 427.2, 39.6], "from": "title-block words (training set)", "text": ["WBS)", "WARD-BECK SYSTEMS", "CFTO-TV"]},
+ "dots": [],
+ "summary": [
+  "- **Sheet:** layout 880134-04-004, size B (assumed) 432 × 279 mm, 2000 × 1294 px traced (0.216 mm/px)",
+  "- **Ink extent:** 1–432 mm across, 0–279 mm up",
+  "- **Outlines:** line 454 rings, 4,620 straight (13,887 mm) / 559 curved (675 mm); text 108 rings, 598 straight (665 mm) / 197 curved (272 mm); tb 37 rings, 204 straight (295 mm) / 33 curved (42.9 mm)",
+  "- **Circles and arcs:** 1 circles, 0 arcs; largest r 1.7 @ (3.6, 15.3)",
+  "- **Closed boxes:** 22 (1 in the title block); named: CFTO-TV CONSOLE STEREO TELEVISION REAR V; 880134 04-004; ScF 1:4",
+  "- **Words (OCR):** 12 in 9 lines: WBS) · WARD-BECK SYSTEMS · CFTO-TV · CONSOLE · STEREO TELEVISION · REAR VIEW LAYOUT · ScF · 1:4 · 880134 04-004",
+  "- **Title block:** (342, 23)–(427, 40) mm: WBS) · WARD-BECK SYSTEMS · CFTO-TV"
+ ]
+}

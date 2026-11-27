@@ -1,0 +1,75 @@
+{
+ "drawing": "Consoles/1980-1989/880134 - CFTO ST/1988 - 880134 - 880134-04-004 - DECOUPLING PLAEDR PLAE FOR PLATE FOR.jpg",
+ "version": 1,
+ "trace": "_traces/fe15dcde80ab3b02.svg",
+ "sheet": {
+  "number": "880134-04-004",
+  "title": "Decoupling Plaedr Plae For Plate For",
+  "dtype": "04",
+  "type": "layout",
+  "size": "B",
+  "size_assumed": true,
+  "rotate": 0,
+  "px": [1414, 2000],
+  "mm": [305.3, 431.8],
+  "mm_per_px": 0.2159
+ },
+ "units": "mm; x right, y up from the sheet's lower-left corner (as in the (traced).dxf)",
+ "bbox": [0.0, 0.0, 305.4, 431.8],
+ "outlines": {
+  "line": {"rings": 288, "straight": {"n": 4091, "mm": 10934.9}, "curved": {"n": 467, "mm": 640.5}},
+  "text": {"rings": 133, "straight": {"n": 812, "mm": 760.3}, "curved": {"n": 296, "mm": 387.3}}
+ },
+ "circles": [{"c": [8.3, 109.8], "r": 3.6, "kind": "circle", "span": 360, "from": ["outline (one edge)"]}],
+ "boxes": [
+  {"mm": [168.6, 220.6, 294.1, 248.1], "w": 125.4, "h": 27.4, "from": "ring"},
+  {"mm": [83.1, 219.4, 166.9, 246.6], "w": 83.8, "h": 27.1, "from": "ring"},
+  {"mm": [168.8, 194.3, 294.5, 221.7], "w": 125.7, "h": 27.4, "from": "ring"},
+  {"mm": [83.3, 193.4, 167.1, 220.2], "w": 83.8, "h": 26.8, "from": "ring"},
+  {"mm": [169.0, 174.7, 294.5, 195.4], "w": 125.4, "h": 20.7, "from": "ring"},
+  {"mm": [83.6, 173.6, 167.3, 193.9], "w": 83.8, "h": 20.3, "from": "ring"},
+  {
+   "mm": [169.3, 103.8, 295.1, 166.5],
+   "w": 125.9,
+   "h": 62.6,
+   "from": "ring",
+   "words": ["5491-006", "DECOUPLING", "PLATE ECR", "425v", "(PS7,PSE)", "CCs", "MISC", "INPUTS"]
+  },
+  {"mm": [207.5, 114.9, 214.0, 126.3], "w": 6.5, "h": 11.4, "from": "ring"},
+  {"mm": [131.1, 113.6, 138.2, 126.0], "w": 7.1, "h": 12.5, "from": "ring"},
+  {"mm": [198.4, 115.9, 203.4, 123.5], "w": 5.0, "h": 7.6, "from": "ring"},
+  {"mm": [140.8, 115.3, 145.7, 122.8], "w": 5.0, "h": 7.6, "from": "ring"},
+  {"mm": [151.6, 65.4, 276.0, 100.8], "w": 124.4, "h": 35.4, "from": "ring"},
+  {"mm": [84.4, 64.6, 151.6, 99.3], "w": 67.1, "h": 34.7, "from": "ring"}
+ ],
+ "text": {
+  "words": 17,
+  "lines": [
+   {"mm": [197.3, 151.3, 214.6, 155.2], "text": "5491-006"},
+   {"mm": [93.7, 146.6, 114.2, 150.9], "text": "DECOUPUNG"},
+   {"mm": [128.2, 147.0, 148.8, 150.9], "text": "DECOUPLING"},
+   {"mm": [195.4, 147.5, 216.1, 152.5], "text": "DECOUPLING"},
+   {"mm": [94.1, 143.8, 113.1, 147.1], "text": "PLAIE F0R"},
+   {"mm": [129.3, 143.8, 147.7, 147.1], "text": "PLAIBoR"},
+   {"mm": [196.7, 144.4, 215.7, 148.3], "text": "PLATE ECR"},
+   {"mm": [203.2, 141.2, 212.9, 145.0], "text": "425v"},
+   {"mm": [99.5, 140.1, 107.5, 143.5], "text": "+124"},
+   {"mm": [130.4, 136.2, 145.9, 140.6], "text": "(PS3,PS4,"},
+   {"mm": [197.3, 136.9, 214.6, 141.2], "text": "(PS7,PSE)"},
+   {"mm": [242.5, 133.4, 251.1, 140.9], "text": "CCs"},
+   {"mm": [95.9, 135.8, 112.1, 140.1], "text": "(PST,P52)"},
+   {"mm": [130.8, 132.6, 146.6, 136.9], "text": "PS,PS6)"},
+   {"mm": [271.2, 130.4, 279.8, 134.2], "text": "MISC"},
+   {"mm": [269.7, 126.5, 281.5, 130.4], "text": "INPUTS"}
+  ]
+ },
+ "dots": [],
+ "summary": [
+  "- **Sheet:** layout 880134-04-004, size B (assumed) 305 × 432 mm, 1414 × 2000 px traced (0.216 mm/px)",
+  "- **Ink extent:** 0–305 mm across, 0–432 mm up",
+  "- **Outlines:** line 288 rings, 4,091 straight (10,935 mm) / 467 curved (640 mm); text 133 rings, 812 straight (760 mm) / 296 curved (387 mm)",
+  "- **Circles and arcs:** 1 circles, 0 arcs; largest r 3.6 @ (8.3, 109.8)",
+  "- **Closed boxes:** 13; named: 5491-006 DECOUPLING PLATE ECR 425v (PS7,",
+  "- **Words (OCR):** 17 in 16 lines: 5491-006 · DECOUPUNG · DECOUPLING · DECOUPLING · PLAIE F0R · PLAIBoR · PLATE ECR · 425v · +124 · (PS3,PS4, · (PS7,PSE) · CCs"
+ ]
+}
